@@ -1,0 +1,16 @@
+/build/
+/build-*/
+/tools/
+/dist/
+/installer/*.exe
+/*.png
+*.user
+*.sqlite*
+*.db
+*.bak
+*.log
+*.dmp
+notes.txt
+.env*
+/installer/*.zip
+/installer/SHA256SUMS.txt
