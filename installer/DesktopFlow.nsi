@@ -37,3 +37,4 @@ Section "Uninstall"
   RMDir /r "$INSTDIR\generic"
   RMDir "$INSTDIR"
 SectionEnd
+
